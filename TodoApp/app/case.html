@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>New Task - Stitch Design</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="case.css">
+</head>
+
+<body>
+  <div class="container">
+    <div>
+      <header>
+        <button><span class="material-symbols-outlined">close</span></button>
+        <h1>New Task</h1>
+        <div style="width: 40px;"></div>
+      </header>
+
+      <main>
+            <div>
+            <label for="task-title">Task Title</label>
+            <input id="task-title" type="text" placeholder="e.g. Design the new dashboard">
+            </div>
+
+            <div>
+            <label for="task-description">Description</label>
+            <textarea id="task-description" placeholder="Add more details about the task..."></textarea>
+            </div>
+
+            <div>
+            <label for="due-date">Due Date</label>
+            <div class="date-wrapper">
+               <input id="due-date" type="date">
+                <span class="material-symbols-outlined">calendar_today</span>
+            </div>
+            </div>
+
+            <div>
+            <h3 style="font-size: 0.875rem; font-weight: 500; color: #374151;">Priority</h3>
+            <div class="priority-options">
+                <div>
+                <input type="radio" id="low" name="priority" value="low" hidden>
+                <label for="low" class="priority-label">Low</label>
+                </div>
+                <div>
+                <input type="radio" id="medium" name="priority" value="medium" hidden checked>
+                <label for="medium" class="priority-label">Medium</label>
+                </div>
+                <div>
+                <input type="radio" id="high" name="priority" value="high" hidden>
+                <label for="high" class="priority-label">High</label>
+                </div>
+            </div>
+        </div>
+      </main>
+    </div>
+
+    <footer>
+      <div class="footer-buttons">
+        <button class="cancel-btn">Cancel</button>
+        <button class="save-btn">Save Task</button>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

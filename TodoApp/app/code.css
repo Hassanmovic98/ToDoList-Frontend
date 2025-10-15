@@ -1,0 +1,170 @@
+
+:root {
+    --bg-light: #f8fafc;
+    --primary: #1380ec;
+    --text-dark: #0d141b;
+    --text-muted: #4c739a;
+    --border-light: #cfdbe7;
+}
+
+body {
+    /* margin: 0; */
+    font-family: Inter, "Noto Sans", sans-serif;
+    background: var(--bg-light);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* ====== HEADER ====== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-light);
+    padding: 1rem;
+    padding-bottom: 0.5rem;
+}
+
+header h2 {
+    flex: 1;
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin: 0;
+    padding-left: 3rem;
+}
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 3rem;
+    width: 3rem;
+}
+
+/* ====== SEARCH BAR ====== */
+.search-container {
+    display: flex;
+    align-items: center;
+    background: #e7edf3;
+    border-radius: 0.5rem;
+    margin: 1rem;
+    padding: 0.5rem 0.75rem;
+}
+
+.search-container svg {
+    color: var(--text-muted);
+    margin-right: 0.5rem;
+}
+
+.search-container input {
+    border: none;
+    outline: none;
+    background: transparent;
+    flex: 1;
+    font-size: 1rem;
+    color: var(--text-dark);
+}
+
+.search-container input::placeholder {
+    color: var(--text-muted);
+}
+
+/* ====== TASK ITEMS ====== */
+.task {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--bg-light);
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e7edf3;
+    min-height: 72px;
+}
+
+.task input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--border-light);
+    border-radius: 4px;
+    cursor: pointer;
+    accent-color: var(--primary);
+}
+
+.task p {
+    margin: 0;
+}
+
+.task-title {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.task-subtitle {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+/* ====== ADD BUTTON ====== */
+.add-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: var(--primary);
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    height: 3.5rem;
+    padding: 0 1.5rem;
+    margin: 1rem;
+    cursor: pointer;
+}
+
+/* ====== FOOTER NAV ====== */
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #e7edf3;
+    background: var(--bg-light);
+    padding: 0.5rem 0.75rem;
+}
+
+footer a {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+footer a.active {
+    color: var(--text-dark);
+}
+
+.footer-icon {
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.25rem;
+}
+
+/* ====== SPACER ====== */
+.bottom-space {
+    height: 20px;
+    background: var(--bg-light);
+}

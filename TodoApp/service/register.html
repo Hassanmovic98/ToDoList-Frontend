@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - To-Do App</title>
+  <link rel="stylesheet" href="register.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+
+
+</head>
+
+<body>
+<div class="page-container">
+  <div>
+    <!-- Header -->
+    <header>
+      <button onclick="history.back()">
+        <svg fill="currentColor" height="24" width="24" viewBox="0 0 256 256">
+          <path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
+        </svg>
+      </button>
+      <h1>Create Account</h1>
+    </header>
+
+
+    <main>
+      <form>
+        <input class ="form-input" type="text" id="first-name" name="first-name" placeholder="firstName"required/>
+        <input class="form-input" type="text" id="last-name" name="last-name" placeholder="lastName" required />
+        <input class="form-input" type="email" id="emailAddress" name="emailAddress" placeholder="emailAddress"required />
+        <input class="form-input" type="text" id="userName" name="username" placeholder="username"required/>
+        <input class="form-input" type="text" id="phoneNumber" name="phoneNumber" placeholder="phoneNumber" required pattern="\d{11}" title="phoneNumber number must be 11 digits"/>
+        <input class="form-input" type="password" id="password" name="password" placeholder="password" required minlength="6"/>
+        <button class="btn-submit" type="submit">Register</button>
+      </form>
+    </main>
+  </div>
+
+
+  <footer>
+    <p>
+      <span style="color: #6b7280;">Already have an account?</span>
+      <a href="login.html">Login</a>
+    </p>
+  </footer>
+</div>
+<script src = "register.js"></script> 
+</body>
+</html>

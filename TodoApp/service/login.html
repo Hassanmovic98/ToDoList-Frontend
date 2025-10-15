@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - To-Do App</title>
+  <link rel="stylesheet" href="login.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  
+</head>
+
+<body>
+<div class="page-container">
+  <main>
+    <div class="form-container">
+      <!-- Header -->
+      <div class="form-header">
+        <h1>Welcome Back</h1>
+        <p>Login to continue to your to-do list.</p>
+      </div>
+
+      <!-- Login Form -->
+      <form>
+        <input class="form-input" type="email" id="email" name="email" placeholder="Username or Email"required/>
+        <input class="form-input" type="password" id="password" name="password" placeholder="Password" required minlength="6" />
+        <a href="#" class="forgot-link">Forgot Password?</a>
+        <button class="btn-login" type="submit">Login</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Don't have an account? <a href="register.html">Register</a></p>
+  </footer>
+</div>
+<script src="login.js"></script>
+</body>
+</html>

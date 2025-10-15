@@ -1,0 +1,137 @@
+
+:root {
+    --primary: #137fec;
+    --background-light: #f6f7f8;
+    --background-dark: #101922;
+    --gray-light: #e5e7eb;
+    --gray-dark: #374151;
+    --text-dark: #1f2937;
+    --text-light: #f9fafb;
+}
+
+body {
+    margin: 0;
+    min-height: max(884px, 100vh);
+    font-family: "Inter", sans-serif;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+
+}
+
+body.dark-mode {
+    background-color: var(--background-dark);
+    color: var(--text-light);
+}
+
+/* Main Container */
+.page-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Header */
+.form-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.form-header h1 {
+    font-size: 2.25rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.form-header p {
+    margin-top: 0.5rem;
+    color: #6b7280;
+}
+
+/* Input Fields */
+.form-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.5rem;
+    background-color: var(--gray-light);
+    color: var(--text-dark);
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+body.dark-mode .form-input {
+    background-color: var(--gray-dark);
+    color: var(--text-light);
+}
+
+.form-input:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 1px;
+}
+
+/* Forgot password */
+.forgot-link {
+    display: block;
+    text-align: right;
+    font-size: 0.875rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* Button */
+.btn-login {
+    width: 100%;
+    background-color: var(--primary);
+    color: white;
+    font-weight: bold;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: rgba(19, 127, 236, 0.9);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+footer a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
